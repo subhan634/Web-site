@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web site!</title>
+  <style>
+    .products {
+      display: flex;
+      flex-wrap: nowrap;   /* sab ek line mein rahenge */
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+      overflow-x: auto;    /* agar screen chhoti ho to scroll aayega */
+    }
+
+    .product {
+      text-align: center;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      padding: 15px;
+      width: 180px; /* chhoti width taake 6 ek sath fit ho jaye */
+      transition: transform 0.3s ease;
+      flex-shrink: 0; /* shrink nahi hoga */
+    }
+
+    .product img {
+      width: 150px;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product img:hover {
+      transform: scale(1.1);
+      box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+    }
+
+    .buy-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 15px;
+      background-color: blue;
+      color: white;
+      font-size: 14px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .buy-btn:hover {
+      background-color: darkblue;
+    }
+  </style>
+</head>
+
+<img src="logo.jpg" alt="">
+<body style="background-color:ghostwhite;">
+    <h1 style="color: rgb(14, 12, 12);
+    font-size:60px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;background-color: gray;padding: 20px 10px 20px 10px;">
+    The Subby Store
+</h1>
+
+    <p style="color:rgb(255, 255, 255);
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;background-color:gray;padding: 50px 50px;">
+    Welcome to Subby Store – your one-stop destination for quality and affordability!<br> At Subby Store, we believe shopping should be simple, fun, and rewarding. Whether you’re looking for daily essentials, <br>trendy products, or unique finds, our wide range of items is carefully selected to meet your needs.<br> With friendly service, great value, and a commitment to customer satisfaction,<br> Subby Store is here to make your shopping experience better every time you visit.</p>
+
+    <hr width="800px">
+<div class="products">
+    <div class="product">
+      <img src="redragon headset.jpg" alt="Product 1">
+      <br><br>
+     
+    <a href="https://redragonzone.pk/products/redragon-h510-zeus-wired-gaming-headset-7-1-surround-detachable-microphone?srsltid=AfmBOopmiCO4JTXqAAwuk2KNn-vOcW8003QEFkwKB-Tn3xwcqBsfKrI1" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="cooling fan.jpg" alt="Product 2">
+      <br><br>
+      <a href="https://redragonzone.pk/products/redragon-gc-f008-computer-case-120mm-pc-cooling-fan?srsltid=AfmBOoovDE4BcEZBVEYg60NjnA4fkWh91H7FAC6RF3DXESsTRm9Tg0R3" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="Monitor.jpg" alt="Product 3">
+      <br><br>
+      
+    <a href="https://redragonzone.pk/products/redragon-amber-27-inches-gaming-monitor?srsltid=AfmBOopXftKTqTCqxdx2PUFX-leMjlqPazxG6FFw1otVXMBc5_2VArnz" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+  </div>
+ <div class="product">
+      <img src="watch1.jpg" alt="Product 4">
+      <br>
+      <a href="https://en-pk.svestonwatches.com/products/sveston-modicci-41mm-46mm-stainless-steel?srsltid=AfmBOopzOC4yAP4Hv3Ipu3jzkRugJ9LnU16f3KBsf2UAp80_3y1zW5ap" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="watch2.jpg" alt="Product 5">
+      <br>
+      <a href="https://en-pk.svestonwatches.com/products/sveston-isabella-smartwatch?srsltid=AfmBOorhs_3Gt4D5pyVj1SB57KxUUoxqmGU3rrHhcv6l1pER6FUqZQlM" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+
+    <div class="product">
+      <img src="watch3.jpg" alt="Product 6">
+      <br>
+      <a href="https://en-pk.svestonwatches.com/products/infinity?srsltid=AfmBOoq1CHt0AEAYFFCYpmD1-fxMdtZMkf_yQMLTm4sjGfOSlTju0xI4" class="buy-btn" target="_blank">Buy Now</a>
+    </div>
+  </div>
+<h5 style="background-color: gray;color: aliceblue;padding-block-end:20px;text-align: center;">All rights are reserved 2025 </h5>
+
+</body>
+</html>
